@@ -1,6 +1,6 @@
 ---
 name: Bug report
-about: Generic feature request issue template
+about: Generic bug report issue template
 title: "[StoreName] - "
 labels: bug
 assignees: ''
